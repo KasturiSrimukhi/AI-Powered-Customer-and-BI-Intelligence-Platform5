@@ -140,3 +140,5 @@ Environment variables:
 - If the service runs out of memory while loading the larger sentiment CSV,
   move it to a larger instance plan.
 
+## Dataset & Large Files
+Download raw and processed dataset files from Google Drive: [Project Large Files](https://drive.google.com/drive/folders/1c8v_HPUP2nWa8z76MOSWb5LOIlcDcqwf?usp=sharing)
