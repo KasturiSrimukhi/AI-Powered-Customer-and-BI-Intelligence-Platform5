@@ -1,4 +1,4 @@
-Live Website: https://ai-customer-bi.onrender.com
+Live Website: https://ai-customer-bi-ss7c.onrender.com/
 # AI-POWERED-CUSTOMER-AND-BUSINESS-INTELLIGENCE-PLATFORM
 ## 1. Project Overview
 
